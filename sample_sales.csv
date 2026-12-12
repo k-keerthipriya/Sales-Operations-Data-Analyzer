@@ -1,0 +1,11 @@
+Order_ID,Date,Customer,Product,Category,Quantity,Unit_Price,Region
+101,2026-01-05,Rahul,Laptop,Electronics,2,55000,South
+102,2026-01-07,Priya,Mouse,Accessories,5,500,South
+103,2026-01-09,Arjun,Keyboard,Accessories,3,1200,North
+104,2026-01-12,Ananya,Monitor,Electronics,2,12000,West
+105,2026-01-15,Kiran,Headphones,Accessories,4,2000,East
+101,2026-01-05,Rahul,Laptop,Electronics,2,55000,South
+107,2026-01-20,Meena,Tablet,Electronics,1,25000,North
+108,2026-01-22,Varun,Mouse,Accessories,,500,West
+109,2026-01-25,Sneha,Monitor,Electronics,2,12000,East
+110,2026-01-28,Ajay,Keyboard,Accessories,3,,South
